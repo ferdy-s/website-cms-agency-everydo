@@ -1,0 +1,41 @@
+# Pakai index.html untuk publik, index.php untuk admin
+
+DirectoryIndex index.html index.php
+
+# Pastikan dibaca & akses diizinkan
+
+<IfModule mod_authz_core.c>
+  Require all granted
+</IfModule>
+<IfModule mod_access_compat.c>
+  Order allow,deny
+  Allow from all
+</IfModule>
+
+# Hindari bentrok nama file/folder
+
+Options -MultiViews
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /Portfolio_Everydo/
+
+# Serve file/folder yang benar apa adanya
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Bonus: dukung /index -> /index.html
+
+RewriteRule ^index/?$ /Portfolio_Everydo/index.html [L]
+
+# Bonus: dukung /id -> /id/index.html
+
+RewriteRule ^id/?$ /Portfolio_Everydo/id/index.html [L]
+
+# Tidak ada fallback ke index.html global, supaya path lain (about.html, blog.php, dll.)
+
+# tetap diakses langsung dan tidak menimbulkan 403.
+
+</IfModule>
