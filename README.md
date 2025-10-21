@@ -3,6 +3,13 @@
 **Last Updated:** October 2025  
 **Maintainer:** Ferdy Salsabilla - PT. RFT Digital Solution (EVERYDO Agency)  
 
+## Dashboard Depan
+<img width="2856" height="1590" alt="image" src="https://github.com/user-attachments/assets/ed54979d-5a34-4984-8586-f77be317859a" />
+
+## Content Management System 
+<img width="2879" height="1594" alt="image" src="https://github.com/user-attachments/assets/92e86bf6-5bf6-4f34-95bf-fb0534306441" />
+
+
 ## 1. OVERVIEW
 Everydo adalah digital agency yang berfokus pada pengembangan website, aplikasi, dan branding digital.  
 Website ini terdiri dari dua sistem utama:
